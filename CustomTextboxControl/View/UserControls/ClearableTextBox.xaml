@@ -9,7 +9,9 @@
     <Grid Background="AliceBlue">
         <TextBox Name="txtInput"
                  VerticalContentAlignment="Center" HorizontalContentAlignment="Center"
-                 
+                 Background="Transparent"
+                 TextChanged="TxtInput_TextChanged"
+                 KeyDown="TxtInput_KeyDown"
                  />
         <TextBlock Name="tbPlaceholder" Text="Placeholder"
                    FontWeight="Light" Foreground="DarkGray"
@@ -22,6 +24,7 @@
                     Content="⮾" FontSize="24" 
                     Background="Transparent" Foreground="DarkGray" BorderThickness="0"
                     Click="btnClear_Click"
+                    IsTabStop="False"
                 />
     </Grid>
 </UserControl>
